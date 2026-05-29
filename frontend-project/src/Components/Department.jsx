@@ -82,7 +82,7 @@ const Department = () => {
                     <h1 className="text-lime-500 font-semibold">
                       Department Code:
                     </h1>
-                    <p className="text-gray-600">{d.dept_code}</p>
+                    <p className="text-gray-600 font-bold">{d.dept_code}</p>
                   </div>
                   <div className="flex justify-between ">
                     <h1 className="text-lime-500 font-semibold">
@@ -94,7 +94,7 @@ const Department = () => {
                     <h1 className="text-lime-500 font-semibold">
                       Base Salary:
                     </h1>
-                    <p className="text-gray-600">
+                    <p className="text-green-600">
                       {parseInt(d.base_salary).toLocaleString()} FRW
                     </p>
                   </div>
@@ -127,9 +127,9 @@ const Department = () => {
                     className="bg-gray-100 text-center hover:bg-white"
                   >
                     <td className="p-1">{i + 1}</td>
-                    <td>{d.dept_code}</td>
+                    <td className="font-bold">{d.dept_code}</td>
                     <td>{d.dept_name}</td>
-                    <td>{parseInt(d.base_salary).toLocaleString()} FRW</td>
+                    <td className="text-green-500">{parseInt(d.base_salary).toLocaleString()} FRW</td>
                   </tr>
                 ))}
               </tbody>

@@ -97,7 +97,7 @@ const Staff = () => {
           {data.length == 0 ? (
             <div className="flex items-center justify-center">
               <div className="w-100 p-2 text-center text-gray-500">
-                <p>No Department Available</p>
+                <p>No Staff Available</p>
               </div>
             </div>
           ) : (
@@ -132,7 +132,7 @@ const Staff = () => {
                   </div>
                   <div className="flex justify-between ">
                     <h1 className="text-lime-500 font-semibold">Department:</h1>
-                    <p className="text-gray-600 capitalize">
+                    <p className="text-gray-600 font-semibold capitalize">
                       {d.dept_id?.dept_name}
                     </p>
                   </div>
@@ -145,7 +145,7 @@ const Staff = () => {
           {data.length == 0 ? (
             <div className="flex items-center justify-center">
               <div className="w-100 p-2 text-center text-gray-500">
-                <p>No Department Available</p>
+                <p>No Staff Available</p>
               </div>
             </div>
           ) : (
@@ -175,7 +175,7 @@ const Staff = () => {
                     <td>{d.address}</td>
                     <td>{d.phone_number}</td>
                     <td>{d.job_title}</td>
-                    <td>{d.dept_id?.dept_name}</td>
+                    <td className="font-semibold">{d.dept_id?.dept_name}</td>
                   </tr>
                 ))}
               </tbody>

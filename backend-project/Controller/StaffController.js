@@ -34,11 +34,15 @@ export const Get = async (req, res) => {
   try {
     const { id } = req.params;
     if (id) {
-      const member = await Staff.findById({ _id: id }).populate("dept_id");
+      const member = await Staff.findById({ _id: id })
+        .populate("dept_id")
+        .sort({ createdAt: -1 });
       return res.json({ success: true, member });
     }
 
-    const staff = await Staff.find().populate("dept_id");
+    const staff = await Staff.find()
+      .populate("dept_id")
+      .sort({ createdAt: -1 });
     return res.json({
       success: true,
       staff,

@@ -33,6 +33,6 @@ app.get("/", (req, res) => {
 
 app.use("/api/auth", userRouter);
 
-app.use("/api/department",departmentRouter)
+app.use("/api/department", departmentRouter);
 app.use("/api/staff", staffRouter);
 app.use("/api/payroll", payrollRouter);

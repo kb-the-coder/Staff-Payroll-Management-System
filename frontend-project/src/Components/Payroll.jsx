@@ -124,7 +124,6 @@ const Payroll = () => {
 
   const staff = dataS.filter((o)=>o.dept_id?._id === fdata.dept_id)
 
-  console.log(dataP)
   return (
     <div>
       <div className="flex items-center justify-between py-3 px-4 bg-taupe-100">
@@ -152,7 +151,7 @@ const Payroll = () => {
           {dataP.length == 0 ? (
             <div className="flex items-center justify-center">
               <div className="w-100 p-2 text-center text-gray-500">
-                <p>No Pay Roll Available</p>
+                <p>No Payroll Available</p>
               </div>
             </div>
           ) : (

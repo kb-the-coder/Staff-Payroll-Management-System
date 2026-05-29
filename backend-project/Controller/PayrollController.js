@@ -3,7 +3,6 @@ import { Payroll } from "../Models/PayrollModel.js";
 
 export const Add = async (req, res) => {
   try {
-    console.log(req.body)
     const {
       staff_id,
       dept_id,
@@ -40,12 +39,13 @@ export const Get = async (req, res) => {
       const pay = await Payroll.findById({ _id: id }).populate([
         "staff_id",
         "dept_id",
-      ]);
+      ]).sort({createdAt:-1});
       return res.json({ success: true, pay });
     }
 
-    const payroll = await Payroll.find().populate(["staff_id"
-      ,"dept_id"]);
+    const payroll = await Payroll.find()
+      .populate(["staff_id", "dept_id"])
+      .sort({ createdAt: -1 });
     return res.json({
       success: true,
       payroll,
